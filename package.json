@@ -1,0 +1,11 @@
+{
+  "name": "nexx-quantum-bot",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "baileys": "latest",
+    "express": "latest",
+    "node-fetch": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
